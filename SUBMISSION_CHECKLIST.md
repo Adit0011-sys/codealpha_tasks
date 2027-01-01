@@ -1,4 +1,4 @@
-# CodeAlpha Submission Checklist – Om Singh
+# CodeAlpha Submission Checklist – Aditya Sharma
 
 - [ ] Run Credit Scoring training and save terminal metrics + confusion matrix screenshot.
 - [ ] Run Speech Emotion Recognition after adding RAVDESS audio files.
