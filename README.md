@@ -1,5 +1,5 @@
 # CodeAlpha Machine Learning Internship Tasks
-**Candidate:** Om Singh  
+**Candidate:** Aditya Sharma
 **Internship:** CodeAlpha – Machine Learning Intern  
 **Repository name:** `codealpha_tasks`
 
