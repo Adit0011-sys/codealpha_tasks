@@ -7,7 +7,7 @@
 - [ ] Create GitHub repository named `codealpha_tasks`.
 - [ ] Upload source files; do not upload restricted or large datasets.
 - [ ] Verify README instructions from a fresh environment.
-- [ ] Submit the repository URL in the CodeAlpha form by 31 December 2026.
+- [ ] Submit the repository URL in the CodeAlpha form by 10 January 2027.
 - [ ] Optional: post a short demo video on LinkedIn, tag `@CodeAlpha` and include `#CodeAlpha`.
 
 Never report fabricated accuracy, screenshots or completion results.
